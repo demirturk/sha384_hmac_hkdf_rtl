@@ -1,0 +1,14 @@
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+dfx_runtime.txt
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr

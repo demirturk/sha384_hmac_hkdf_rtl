@@ -1,0 +1,3 @@
+profile,vivado_version,kat_count,negative_count,requests,responses,input_beats,output_beats,output_stalls,response_stalls,xvlog_warnings,xvlog_errors,xelab_warnings,xelab_errors,xsim_warnings,xsim_errors,result
+MATCHED,2025.2,99,8,130,130,473,231,231,130,0,0,0,0,0,0,PASS
+AREA,2025.2,99,8,130,130,473,231,231,130,0,0,0,0,0,0,PASS
